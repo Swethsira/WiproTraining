@@ -1,0 +1,49 @@
+Create 2 tables in MySQL:
+1.	Customer
+	cust_id PK
+	cust_name
+	cust_contact
+	cust_gender
+	cust_addr
+	city
+	zipcode
+
+2.	Product
+	cust_id FK to Customer(cust_id)
+	product_id - PK
+	product_code
+	product_desc
+	product_price
+	product_qty
+	product_expdate
+	
+
+1.	create a Customer class and add the following fields:
+	a.	cust_id
+	b.	cust_name
+	c.	cust_contact
+	d.	cust_gender
+	e.	cust_addr
+	f.	city
+	g.	zipcode
+	
+2.	create an Product class and add the following fields:
+	product_id
+	product_code
+	product_desc
+	product_price
+	product_qty
+	product_expdate
+	
+3.	create a separate class for a database connection 
+	with MySQL.
+	
+4.	A user has to write the following methods:
+		a.	insert the data in the customer table
+		b.	insert the data in the product table
+		c.	buy the products wrt the customer
+		d.	display the customer data wrt products and total price.
+		
+5.	Finally do JUnit testing on all the methods.			
+		
+		

@@ -1,0 +1,65 @@
+How to Configure Git path with Jenkins job
+===========================================
+1.Create a sample program 
+- Create a simple java file
+- Right Click to open the Git Bash in File Explorer
+- In Git Bash write the following commands:
+			- git init
+			- git status
+			- git add . OR git add Sample.java
+			- git status
+			- git commit -m "Changes Committed"
+Add this program to Github
+			- 	Goto your git PUBLIC repository and 
+				Add NEW repository
+			- NAme: gitjenkinsintegration
+			- Upload the file -
+https://github.com/gituserprof/gitjenkinsintegration.git			
+				git remote add origin "public repo URL"
+			- git push -u origin master
+			- Refresh yout github repo page and 
+				will find Sample.java
+	
+			
+2.	Create a JEnkins job - 
+	- login to jenkins homepage localhost:9090/login...
+	- create a New Item(job) -jenkinsgitdemo
+	- choose the fresstyle project, click OK
+	Now you have to download plugins
+		- Click on Manage Jenkinks
+		- Then click on Manage plugin
+	
+	Add Git plugin to jenkins
+		- Download the git pugin ---see on available tab
+		
+
+5.	Configure jenkins job
+	-Click on configure
+	- Click on Source Code Management
+			Select Git
+	- Enter the repository URL
+	- Clcik on Apply
+	- Click Build Triggers tab
+	- Select Poll SCM
+	- Write ***** in schedule - Click Apply
+	- Under Build- click "Add build step and 
+		select execute Windows Batch Command
+	- In Command Window write:  java Sample
+	- Click Apply and Save
+	- Click " Build Now" - see the Console Output
+	- Do some changes in Sample.java and then re-compile
+	- Open gitbash again
+	- $ git status	
+			modified: Sample.java
+	- git add Sample.java
+	- git status
+	- git commit -m "Changes Committed Again"
+	- git push -u origin master
+	- Refresh your git repository to see the changes
+	- Goto Jenkins click Build Now
+	- See the Console Output - Change in the source code
+		triggered the jenkins job
+	
+	
+	
+

@@ -1,0 +1,63 @@
+Configure jar file in Maven project
+==================================
+src
+	java
+		UtilityClass.java
+test
+	java
+		UtilityTest.java
+		
+UtilityClass.java
+=================
+
+public 	class UtilityClass{
+
+	public static int add(int x,int y){
+		return (x+y);
+	}	
+	public ststic int sub(int x,int y){
+		return (x-y);
+	}
+	public static int mul(int x,int y){
+		return (x*y);
+	}
+	public static int div(int x,int y){
+		return (x/y);
+	}
+}
+
+Right Click on "UtilityClass.java" and 
+Run as---> Maven install
+
+This will create a (jar file) "UtilityClass.jar" in your targets folder
+
+1.	Create a New Project----> ImplUClass	  
+2.	Create a main class with the name ImplUtlityClass.java
+3.	Right Click on the project folder and click on:
+4.	Build Path--->Configure Bu8ild Path--->Libraries--->
+	ClassPath---> Add External jar(UtilityClass.jar)
+5.	Update your Maven Project.
+
+
+In your ImplUtlityClass.java write the following code.
+import com.example.UtilityClass;
+
+class ImplUtlityClass{
+	public static void main(String[] args){
+		int result =  UtilityClass.add(3433,33);
+		System.out.println("Addition is: "+result);
+		.
+		.
+		.
+		.
+		.
+	}
+	
+}
+}	
+
+
+
+	  
+	  
+	  
